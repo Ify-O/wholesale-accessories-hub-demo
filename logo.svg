@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 112" role="img" aria-labelledby="t">
+  <title id="t">Wholesale Accessories Hub</title>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="6" x2="0" y2="68">
+      <stop offset="0" stop-color="#f7e08a"/>
+      <stop offset="0.45" stop-color="#d4af37"/>
+      <stop offset="1" stop-color="#9c7a1c"/>
+    </linearGradient>
+    <clipPath id="c"><rect x="0" y="6" width="300" height="62"/></clipPath>
+  </defs>
+  <g transform="translate(8 0)" clip-path="url(#c)" fill="none" stroke="url(#g)" stroke-width="11" stroke-linejoin="miter" stroke-miterlimit="10">
+    <polyline points="31,-6 54,80 76,22 98,80 121,-6"/>
+    <polyline points="128,80 154,0 180,80"/>
+    <line x1="140" y1="50" x2="168" y2="50"/>
+    <line x1="202" y1="0" x2="202" y2="80"/>
+    <line x1="252" y1="0" x2="252" y2="80"/>
+    <line x1="202" y1="38" x2="252" y2="38"/>
+  </g>
+  <g fill="#d4af37">
+    <rect x="30" y="81" width="110" height="1.2"/>
+    <rect x="160" y="81" width="110" height="1.2"/>
+    <rect x="145.5" y="76.5" width="9" height="9" transform="rotate(45 150 81)"/>
+  </g>
+  <text x="150" y="105" text-anchor="middle" fill="#f5f0e1" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" letter-spacing="2.4">WHOLESALE ACCESSORIES HUB</text>
+</svg>
