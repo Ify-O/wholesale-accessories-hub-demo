@@ -36,7 +36,11 @@ through a contact form, WhatsApp and Telegram.
 
 **For visitors**
 
-- **Catalogue in four collections:** jewelry sets, earrings, necklaces, and brooches, bangles and more.
+- **Premium look:** ivory, black and champagne gold, elegant serif headings and arch-framed photography.
+- **Transparent prices:** prices are exactly as you see, with no hidden prices.
+- **Catalogue in four collections:** jewelry sets, earrings, necklaces, and brooches, bangles and more, with an *Enquire on WhatsApp* link on every piece that names it for you.
+- **Ordering in five steps:** join the Telegram channel or WhatsApp group, browse and pick, send your list, confirm and pay, receive and sell.
+- **Client reviews** that move on their own, with a pause button.
 - **Clear story:** About and Team pages explain who the business is and how it works.
 - **Easy to reach:** contact form, one-tap WhatsApp chat, WhatsApp group and Telegram channel invitations, social links.
 - **Works on every screen:** responsive layout for phones, tablets and desktops.
