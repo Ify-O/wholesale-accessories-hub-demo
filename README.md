@@ -18,8 +18,7 @@
 
 ![Homepage](screenshots/home.jpg)
 
-> This is the public overview. The source code is kept in a private repository; the full public
-> launch is planned for 2027.
+> This is the public overview of the live site. The source code is kept in a private repository.
 
 ---
 
@@ -31,7 +30,7 @@ through a contact form, WhatsApp and Telegram.
 
 | Status | Hosting | Stack | Backend |
 | --- | --- | --- | --- |
-| Live, pre-launch | Netlify | HTML, CSS, JavaScript | None (Netlify Forms) |
+| Live | Netlify | HTML, CSS, JavaScript | None (Netlify Forms) |
 
 ## Features
 
